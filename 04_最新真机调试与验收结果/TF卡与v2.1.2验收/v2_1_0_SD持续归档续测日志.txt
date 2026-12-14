@@ -1,0 +1,339 @@
+[17:50:51] === V2.0 模块 B (v2.1.0) 带 ACK 闭环 SD 持续归档续测开始 ===
+[17:50:52] 192.168.10.100:1883 未检测到 Broker，正在临时启动 gateway_mqtt.py --broker ...
+[17:50:53] 临时 Broker 已就绪 (PID=9508)。
+[17:50:53] [MQTT] 已连接 192.168.10.100:1883 并订阅 gw/01/telemetry(QoS1), gw/01/status(QoS0)
+[17:50:53] --- [初始查询] 等待板子上报并查询 VERSION / TIME / STATUS / SD ---
+[17:50:53] [CMD ->] VERSION
+[17:50:53] [TELEM]  seq=3189 utc=1796027358 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:53] [TELEM]  seq=3190 utc=1796027360 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:53] [TELEM]  seq=3191 utc=1796027362 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=271 relay=0
+[17:50:53] [TELEM]  seq=3192 utc=1796027364 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:54] [TELEM]  seq=3193 utc=1796027366 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:54] [TELEM]  seq=3194 utc=1796027368 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:54] [TELEM]  seq=3195 utc=1796027370 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:54] [TELEM]  seq=3196 utc=1796027372 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:54] [TELEM]  seq=3197 utc=1796027374 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:54] [TELEM]  seq=3198 utc=1796027376 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:54] [TELEM]  seq=3199 utc=1796027378 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=271 relay=0
+[17:50:55] [TELEM]  seq=3200 utc=1796027380 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:55] [TELEM]  seq=3201 utc=1796027382 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:55] [TELEM]  seq=3202 utc=1796027384 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:56] [TELEM]  seq=3203 utc=1796027386 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:56] [TELEM]  seq=3204 utc=1796027388 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:56] [TELEM]  seq=3205 utc=1796027390 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=271 relay=0
+[17:50:56] [TELEM]  seq=3206 utc=1796027392 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:56] [TELEM]  seq=3207 utc=1796027394 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:57] [TELEM]  seq=3208 utc=1796027396 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:57] [TELEM]  seq=3209 utc=1796027398 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=271 relay=0
+[17:50:57] [TELEM]  seq=3210 utc=1796027400 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:57] [TELEM]  seq=3211 utc=1796027402 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=271 relay=0
+[17:50:58] [TELEM]  seq=3212 utc=1796027404 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:58] [TELEM]  seq=3213 utc=1796027406 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:58] [TELEM]  seq=3214 utc=1796027408 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:58] [CMD ->] VERSION
+[17:50:58] [STATUS] VERSION fw=2.1.0 ota=CONFIRMED attempts=0 err=0
+[17:50:58] [CMD ->] TIME
+[17:50:58] [STATUS] TIME utc=1796032258 valid=1 lse=1 vbat=1 boots=8 iwdg=0 bdcr=0x00008103
+[17:50:58] [CMD ->] STATUS
+[17:50:58] [STATUS] STATUS sensor=OK hum_x10=221 temp_x10=273 relay=0 mode=AUTO period_ms=2000 on_x10=310 off_x10=305 rtc=OK utc=1796032258 boots=8 iwdg=0 sd=OK
+[17:50:58] [CMD ->] SD
+[17:50:58] [STATUS] SD state=OK clk=1 arch_id=3312 pend=14 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:50:58] --- [阶段 A] 自动回发 ACK 排空历史队列，等待首条 replay=0 且 seq > 3296 (最多 90s) ---
+[17:50:58] [TELEM]  seq=3215 utc=1796027410 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:59] [TELEM]  seq=3216 utc=1796027412 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=271 relay=0
+[17:50:59] [TELEM]  seq=3217 utc=1796027414 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:50:59] [TELEM]  seq=3218 utc=1796027416 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=271 relay=0
+[17:50:59] [TELEM]  seq=3219 utc=1796027418 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:00] [TELEM]  seq=3220 utc=1796027420 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:00] [TELEM]  seq=3221 utc=1796027422 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:00] [TELEM]  seq=3222 utc=1796027424 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:00] [TELEM]  seq=3223 utc=1796027426 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:01] [TELEM]  seq=3224 utc=1796027428 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:01] [TELEM]  seq=3225 utc=1796027430 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:01] [TELEM]  seq=3226 utc=1796027432 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:01] [TELEM]  seq=3227 utc=1796027434 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:01] [TELEM]  seq=3228 utc=1796027436 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:02] [TELEM]  seq=3229 utc=1796027438 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:02] [TELEM]  seq=3230 utc=1796027440 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:02] [TELEM]  seq=3231 utc=1796027442 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:02] [TELEM]  seq=3232 utc=1796027444 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:03] [TELEM]  seq=3233 utc=1796027446 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:03] [TELEM]  seq=3234 utc=1796027448 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:03] [TELEM]  seq=3235 utc=1796027450 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:04] [TELEM]  seq=3236 utc=1796027452 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:04] [TELEM]  seq=3237 utc=1796027454 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:04] [TELEM]  seq=3238 utc=1796027456 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:04] [TELEM]  seq=3239 utc=1796027458 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:04] [TELEM]  seq=3240 utc=1796027460 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:05] [TELEM]  seq=3241 utc=1796027462 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:05] [TELEM]  seq=3242 utc=1796027464 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:05] [TELEM]  seq=3243 utc=1796027466 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:05] [TELEM]  seq=3244 utc=1796027468 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=271 relay=0
+[17:51:06] [TELEM]  seq=3245 utc=1796027470 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:06] [TELEM]  seq=3246 utc=1796027472 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:06] [TELEM]  seq=3247 utc=1796027474 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:06] [TELEM]  seq=3248 utc=1796027476 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:06] [TELEM]  seq=3249 utc=1796027478 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:07] [TELEM]  seq=3250 utc=1796027480 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:07] [TELEM]  seq=3251 utc=1796027482 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:07] [TELEM]  seq=3252 utc=1796027484 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:08] [TELEM]  seq=3253 utc=1796027486 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:08] [TELEM]  seq=3254 utc=1796027488 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:08] [TELEM]  seq=3255 utc=1796027490 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:08] [TELEM]  seq=3256 utc=1796027492 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=271 relay=0
+[17:51:08] [TELEM]  seq=3257 utc=1796027494 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:09] [TELEM]  seq=3258 utc=1796027496 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:09] [TELEM]  seq=3259 utc=1796027498 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:09] [TELEM]  seq=3260 utc=1796027500 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:09] [TELEM]  seq=3261 utc=1796027502 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:10] [TELEM]  seq=3262 utc=1796027504 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:10] [TELEM]  seq=3263 utc=1796027506 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:10] [TELEM]  seq=3264 utc=1796027508 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:10] [TELEM]  seq=3265 utc=1796027510 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:11] [TELEM]  seq=3266 utc=1796027512 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:11] [TELEM]  seq=3267 utc=1796027514 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:11] [TELEM]  seq=3268 utc=1796027516 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:11] [TELEM]  seq=3269 utc=1796027518 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=228 temp_x10=272 relay=0
+[17:51:12] [TELEM]  seq=3270 utc=1796027520 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:12] [TELEM]  seq=3271 utc=1796027522 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=228 temp_x10=272 relay=0
+[17:51:12] [TELEM]  seq=3272 utc=1796027524 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=228 temp_x10=272 relay=0
+[17:51:12] [TELEM]  seq=3273 utc=1796027526 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=228 temp_x10=272 relay=0
+[17:51:13] [TELEM]  seq=3274 utc=1796027528 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=228 temp_x10=272 relay=0
+[17:51:13] [TELEM]  seq=3275 utc=1796027530 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:13] [TELEM]  seq=3276 utc=1796027532 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=228 temp_x10=272 relay=0
+[17:51:13] [TELEM]  seq=3277 utc=1796027534 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:13] [TELEM]  seq=3278 utc=1796027536 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:14] [TELEM]  seq=3279 utc=1796027538 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=228 temp_x10=272 relay=0
+[17:51:14] [TELEM]  seq=3280 utc=1796027540 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:14] [TELEM]  seq=3281 utc=1796027542 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:15] [TELEM]  seq=3282 utc=1796027544 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:15] [TELEM]  seq=3283 utc=1796027545 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:15] [TELEM]  seq=3284 utc=1796027547 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:15] [TELEM]  seq=3285 utc=1796027549 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:16] [TELEM]  seq=3286 utc=1796027551 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:16] [TELEM]  seq=3287 utc=1796027553 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:16] [TELEM]  seq=3288 utc=1796027555 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:16] [TELEM]  seq=3289 utc=1796027557 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:16] [TELEM]  seq=3290 utc=1796027559 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:17] [TELEM]  seq=3291 utc=1796027561 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:17] [TELEM]  seq=3292 utc=1796027563 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=228 temp_x10=272 relay=0
+[17:51:17] [TELEM]  seq=3293 utc=1796027565 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:17] [TELEM]  seq=3294 utc=1796027567 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:17] [TELEM]  seq=3295 utc=1796027569 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:18] [TELEM]  seq=3296 utc=1796027571 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:51:18] [TELEM]  seq=3297 utc=1796032019 tv=1 age_ms=259809 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:18] 排空完成: 耗时 19.68s, 排空重放 108 条, 首条实时记录 seq=3297
+[17:51:18] [CMD ->] SD
+[17:51:18] [STATUS] SD state=OK clk=1 arch_id=3312 pend=97 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:51:18] --- [阶段 B] 实时 2s 采集与 SD 增量落盘观测 (持续 70s, 每 10s 查询 SD) ---
+[17:51:18] [TELEM]  seq=3298 utc=1796032021 tv=1 age_ms=258368 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:19] [TELEM]  seq=3299 utc=1796032023 tv=1 age_ms=256590 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:19] [TELEM]  seq=3300 utc=1796032025 tv=1 age_ms=254812 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:19] [TELEM]  seq=3301 utc=1796032027 tv=1 age_ms=253034 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:19] [TELEM]  seq=3302 utc=1796032029 tv=1 age_ms=251256 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=274 relay=0
+[17:51:20] [TELEM]  seq=3303 utc=1796032031 tv=1 age_ms=249478 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:20] [TELEM]  seq=3304 utc=1796032033 tv=1 age_ms=247700 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:20] [TELEM]  seq=3305 utc=1796032035 tv=1 age_ms=245931 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=274 relay=0
+[17:51:20] [TELEM]  seq=3306 utc=1796032037 tv=1 age_ms=244158 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:21] [TELEM]  seq=3307 utc=1796032039 tv=1 age_ms=242380 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=273 relay=0
+[17:51:21] [TELEM]  seq=3308 utc=1796032041 tv=1 age_ms=240602 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=273 relay=0
+[17:51:21] [TELEM]  seq=3309 utc=1796032043 tv=1 age_ms=238824 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=273 relay=0
+[17:51:21] [TELEM]  seq=3310 utc=1796032045 tv=1 age_ms=237046 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=274 relay=0
+[17:51:21] [TELEM]  seq=3311 utc=1796032047 tv=1 age_ms=235268 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=273 relay=0
+[17:51:22] [TELEM]  seq=3312 utc=1796032049 tv=1 age_ms=233490 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=273 relay=0
+[17:51:22] [TELEM]  seq=3313 utc=1796032051 tv=1 age_ms=231712 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=273 relay=0
+[17:51:22] [TELEM]  seq=3314 utc=1796032053 tv=1 age_ms=230250 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=273 relay=0
+[17:51:23] [TELEM]  seq=3315 utc=1796032055 tv=1 age_ms=228472 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=273 relay=0
+[17:51:23] [TELEM]  seq=3316 utc=1796032057 tv=1 age_ms=226694 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=274 relay=0
+[17:51:23] [TELEM]  seq=3317 utc=1796032059 tv=1 age_ms=224916 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=274 relay=0
+[17:51:23] [TELEM]  seq=3318 utc=1796032061 tv=1 age_ms=223138 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=273 relay=0
+[17:51:23] [TELEM]  seq=3319 utc=1796032063 tv=1 age_ms=221326 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=274 relay=0
+[17:51:24] [TELEM]  seq=3320 utc=1796032064 tv=1 age_ms=219513 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:24] [TELEM]  seq=3321 utc=1796032066 tv=1 age_ms=217700 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=273 relay=0
+[17:51:24] [TELEM]  seq=3322 utc=1796032068 tv=1 age_ms=215887 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:24] [TELEM]  seq=3323 utc=1796032070 tv=1 age_ms=214085 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:24] [TELEM]  seq=3324 utc=1796032072 tv=1 age_ms=212307 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:25] [TELEM]  seq=3325 utc=1796032074 tv=1 age_ms=210495 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=274 relay=0
+[17:51:25] [TELEM]  seq=3326 utc=1796032077 tv=1 age_ms=208402 queue_drop=0 cache_drop=0 replay=0 Sensor read failed state=0 uart=0x00
+[17:51:25] [TELEM]  seq=3327 utc=1796032078 tv=1 age_ms=206869 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:25] [TELEM]  seq=3328 utc=1796032080 tv=1 age_ms=205056 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:25] [TELEM]  seq=3329 utc=1796032082 tv=1 age_ms=203243 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:26] [TELEM]  seq=3330 utc=1796032084 tv=1 age_ms=201430 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:26] [TELEM]  seq=3331 utc=1796032086 tv=1 age_ms=199618 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:26] [TELEM]  seq=3332 utc=1796032088 tv=1 age_ms=197805 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:26] [TELEM]  seq=3333 utc=1796032090 tv=1 age_ms=196005 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:26] [TELEM]  seq=3334 utc=1796032092 tv=1 age_ms=194227 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:27] [TELEM]  seq=3335 utc=1796032094 tv=1 age_ms=192414 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:27] [TELEM]  seq=3336 utc=1796032096 tv=1 age_ms=190601 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=274 relay=0
+[17:51:27] [TELEM]  seq=3337 utc=1796032098 tv=1 age_ms=188789 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:27] [TELEM]  seq=3338 utc=1796032100 tv=1 age_ms=186976 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:27] [TELEM]  seq=3339 utc=1796032102 tv=1 age_ms=185163 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:27] [TELEM]  seq=3340 utc=1796032104 tv=1 age_ms=183350 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=274 relay=0
+[17:51:28] [TELEM]  seq=3341 utc=1796032106 tv=1 age_ms=181537 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:28] [TELEM]  seq=3342 utc=1796032108 tv=1 age_ms=179724 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:28] [TELEM]  seq=3343 utc=1796032110 tv=1 age_ms=177911 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:28] [TELEM]  seq=3344 utc=1796032112 tv=1 age_ms=176108 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:28] [TELEM]  seq=3345 utc=1796032114 tv=1 age_ms=174330 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:28] [CMD ->] SD
+[17:51:29] [STATUS] SD state=OK clk=1 arch_id=3362 pend=72 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:51:29] [TELEM]  seq=3346 utc=1796032116 tv=1 age_ms=172537 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=274 relay=0
+[17:51:29] [TELEM]  seq=3347 utc=1796032118 tv=1 age_ms=170740 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:29] [TELEM]  seq=3348 utc=1796032120 tv=1 age_ms=168927 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:29] [TELEM]  seq=3349 utc=1796032122 tv=1 age_ms=167117 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:29] [TELEM]  seq=3350 utc=1796032124 tv=1 age_ms=165304 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:30] [TELEM]  seq=3351 utc=1796032126 tv=1 age_ms=163491 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:30] [TELEM]  seq=3352 utc=1796032128 tv=1 age_ms=161678 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:30] [TELEM]  seq=3353 utc=1796032130 tv=1 age_ms=159865 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:30] [TELEM]  seq=3354 utc=1796032132 tv=1 age_ms=158061 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:30] [TELEM]  seq=3355 utc=1796032134 tv=1 age_ms=156283 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=274 relay=0
+[17:51:31] [TELEM]  seq=3356 utc=1796032136 tv=1 age_ms=154470 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:31] [TELEM]  seq=3357 utc=1796032138 tv=1 age_ms=152657 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=273 relay=0
+[17:51:31] [TELEM]  seq=3358 utc=1796032140 tv=1 age_ms=150844 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:31] [TELEM]  seq=3359 utc=1796032142 tv=1 age_ms=149031 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:31] [TELEM]  seq=3360 utc=1796032144 tv=1 age_ms=147218 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:32] [TELEM]  seq=3361 utc=1796032146 tv=1 age_ms=145405 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:32] [TELEM]  seq=3362 utc=1796032148 tv=1 age_ms=143592 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:32] [TELEM]  seq=3363 utc=1796032150 tv=1 age_ms=141779 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:32] [TELEM]  seq=3364 utc=1796032152 tv=1 age_ms=139966 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:32] [TELEM]  seq=3365 utc=1796032154 tv=1 age_ms=138157 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:32] [TELEM]  seq=3366 utc=1796032156 tv=1 age_ms=136379 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=274 relay=0
+[17:51:33] [TELEM]  seq=3367 utc=1796032158 tv=1 age_ms=134566 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:33] [TELEM]  seq=3368 utc=1796032160 tv=1 age_ms=132753 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:33] [TELEM]  seq=3369 utc=1796032162 tv=1 age_ms=130940 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:33] [TELEM]  seq=3370 utc=1796032164 tv=1 age_ms=129127 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:33] [TELEM]  seq=3371 utc=1796032166 tv=1 age_ms=127314 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:34] [TELEM]  seq=3372 utc=1796032168 tv=1 age_ms=125501 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:34] [TELEM]  seq=3373 utc=1796032170 tv=1 age_ms=123688 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:34] [TELEM]  seq=3374 utc=1796032172 tv=1 age_ms=121875 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:34] [TELEM]  seq=3375 utc=1796032174 tv=1 age_ms=120076 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:34] [TELEM]  seq=3376 utc=1796032176 tv=1 age_ms=118298 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:35] [TELEM]  seq=3377 utc=1796032178 tv=1 age_ms=116485 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:35] [TELEM]  seq=3378 utc=1796032180 tv=1 age_ms=114672 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:35] [TELEM]  seq=3379 utc=1796032182 tv=1 age_ms=112859 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:35] [TELEM]  seq=3380 utc=1796032184 tv=1 age_ms=111046 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:35] [TELEM]  seq=3381 utc=1796032186 tv=1 age_ms=109233 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:36] [TELEM]  seq=3382 utc=1796032188 tv=1 age_ms=107420 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=274 relay=0
+[17:51:36] [TELEM]  seq=3383 utc=1796032190 tv=1 age_ms=105607 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:36] [TELEM]  seq=3384 utc=1796032192 tv=1 age_ms=103794 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:36] [TELEM]  seq=3385 utc=1796032194 tv=1 age_ms=101981 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:36] [TELEM]  seq=3386 utc=1796032196 tv=1 age_ms=100207 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=219 temp_x10=273 relay=0
+[17:51:36] [TELEM]  seq=3387 utc=1796032198 tv=1 age_ms=98394 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=218 temp_x10=273 relay=0
+[17:51:37] [TELEM]  seq=3388 utc=1796032200 tv=1 age_ms=96547 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=218 temp_x10=273 relay=0
+[17:51:37] [TELEM]  seq=3389 utc=1796032202 tv=1 age_ms=94700 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=218 temp_x10=273 relay=0
+[17:51:37] [TELEM]  seq=3390 utc=1796032204 tv=1 age_ms=92853 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=218 temp_x10=273 relay=0
+[17:51:37] [TELEM]  seq=3391 utc=1796032206 tv=1 age_ms=91006 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=218 temp_x10=273 relay=0
+[17:51:37] [TELEM]  seq=3392 utc=1796032208 tv=1 age_ms=89159 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=218 temp_x10=273 relay=0
+[17:51:37] [TELEM]  seq=3393 utc=1796032210 tv=1 age_ms=87312 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=218 temp_x10=273 relay=0
+[17:51:38] [TELEM]  seq=3394 utc=1796032212 tv=1 age_ms=85465 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=219 temp_x10=273 relay=0
+[17:51:38] [TELEM]  seq=3395 utc=1796032214 tv=1 age_ms=83618 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=219 temp_x10=273 relay=0
+[17:51:38] [TELEM]  seq=3396 utc=1796032216 tv=1 age_ms=81771 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=219 temp_x10=274 relay=0
+[17:51:38] [TELEM]  seq=3397 utc=1796032218 tv=1 age_ms=79933 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=219 temp_x10=273 relay=0
+[17:51:38] [TELEM]  seq=3398 utc=1796032220 tv=1 age_ms=78088 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=219 temp_x10=273 relay=0
+[17:51:38] [TELEM]  seq=3399 utc=1796032222 tv=1 age_ms=76310 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=219 temp_x10=273 relay=0
+[17:51:39] [TELEM]  seq=3400 utc=1796032224 tv=1 age_ms=74480 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=219 temp_x10=273 relay=0
+[17:51:39] [CMD ->] SD
+[17:51:39] [STATUS] SD state=OK clk=1 arch_id=3437 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:51:39] [TELEM]  seq=3401 utc=1796032226 tv=1 age_ms=72653 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=219 temp_x10=273 relay=0
+[17:51:39] [TELEM]  seq=3402 utc=1796032228 tv=1 age_ms=70806 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=219 temp_x10=273 relay=0
+[17:51:39] [TELEM]  seq=3403 utc=1796032230 tv=1 age_ms=68959 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=219 temp_x10=273 relay=0
+[17:51:39] [TELEM]  seq=3404 utc=1796032232 tv=1 age_ms=67112 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:39] [TELEM]  seq=3405 utc=1796032234 tv=1 age_ms=65265 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:39] [TELEM]  seq=3406 utc=1796032236 tv=1 age_ms=63418 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:40] [TELEM]  seq=3407 utc=1796032238 tv=1 age_ms=61571 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:40] [TELEM]  seq=3408 utc=1796032240 tv=1 age_ms=59724 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=273 relay=0
+[17:51:40] [TELEM]  seq=3409 utc=1796032242 tv=1 age_ms=57877 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=274 relay=0
+[17:51:40] [TELEM]  seq=3410 utc=1796032244 tv=1 age_ms=56030 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=273 relay=0
+[17:51:40] [TELEM]  seq=3411 utc=1796032246 tv=1 age_ms=54252 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=273 relay=0
+[17:51:40] [TELEM]  seq=3412 utc=1796032248 tv=1 age_ms=52422 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=223 temp_x10=273 relay=0
+[17:51:41] [TELEM]  seq=3413 utc=1796032250 tv=1 age_ms=50575 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:41] [TELEM]  seq=3414 utc=1796032252 tv=1 age_ms=48728 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:41] [TELEM]  seq=3415 utc=1796032254 tv=1 age_ms=46881 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:41] [TELEM]  seq=3416 utc=1796032256 tv=1 age_ms=45034 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:41] [TELEM]  seq=3417 utc=1796032258 tv=1 age_ms=43187 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:41] [TELEM]  seq=3418 utc=1796032260 tv=1 age_ms=41340 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:42] [TELEM]  seq=3419 utc=1796032262 tv=1 age_ms=39493 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=274 relay=0
+[17:51:42] [TELEM]  seq=3420 utc=1796032264 tv=1 age_ms=37646 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:42] [TELEM]  seq=3421 utc=1796032266 tv=1 age_ms=35799 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:42] [TELEM]  seq=3422 utc=1796032268 tv=1 age_ms=33953 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:42] [TELEM]  seq=3423 utc=1796032270 tv=1 age_ms=32106 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=219 temp_x10=273 relay=0
+[17:51:42] [TELEM]  seq=3424 utc=1796032272 tv=1 age_ms=30328 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=219 temp_x10=273 relay=0
+[17:51:43] [TELEM]  seq=3425 utc=1796032274 tv=1 age_ms=28498 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=219 temp_x10=273 relay=0
+[17:51:43] [TELEM]  seq=3426 utc=1796032276 tv=1 age_ms=26651 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:43] [TELEM]  seq=3427 utc=1796032278 tv=1 age_ms=24804 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:43] [TELEM]  seq=3428 utc=1796032280 tv=1 age_ms=22957 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:43] [TELEM]  seq=3429 utc=1796032282 tv=1 age_ms=21110 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:43] [TELEM]  seq=3430 utc=1796032284 tv=1 age_ms=19266 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:43] [TELEM]  seq=3431 utc=1796032286 tv=1 age_ms=17419 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:44] [TELEM]  seq=3432 utc=1796032288 tv=1 age_ms=15572 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:44] [TELEM]  seq=3433 utc=1796032290 tv=1 age_ms=13741 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:44] [TELEM]  seq=3434 utc=1796032292 tv=1 age_ms=11894 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:44] [TELEM]  seq=3435 utc=1796032294 tv=1 age_ms=10047 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:44] [TELEM]  seq=3436 utc=1796032296 tv=1 age_ms=8269 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:51:45] [TELEM]  seq=3437 utc=1796032298 tv=1 age_ms=6439 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:45] [TELEM]  seq=3438 utc=1796032300 tv=1 age_ms=4592 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:45] [TELEM]  seq=3439 utc=1796032302 tv=1 age_ms=2745 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:45] [TELEM]  seq=3440 utc=1796032304 tv=1 age_ms=898 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:47] [TELEM]  seq=3441 utc=1796032306 tv=1 age_ms=448 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:48] [TELEM]  seq=3442 utc=1796032308 tv=1 age_ms=168 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:51:49] [CMD ->] SD
+[17:51:49] [STATUS] SD state=OK clk=1 arch_id=3442 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:51:50] [TELEM]  seq=3443 utc=1796032310 tv=1 age_ms=167 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:52] [TELEM]  seq=3444 utc=1796032312 tv=1 age_ms=142 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:54] [TELEM]  seq=3445 utc=1796032314 tv=1 age_ms=168 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:56] [TELEM]  seq=3446 utc=1796032316 tv=1 age_ms=143 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:58] [TELEM]  seq=3447 utc=1796032318 tv=1 age_ms=169 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:51:59] [CMD ->] SD
+[17:51:59] [STATUS] SD state=OK clk=1 arch_id=3447 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:52:00] [TELEM]  seq=3448 utc=1796032320 tv=1 age_ms=182 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:52:02] [TELEM]  seq=3449 utc=1796032322 tv=1 age_ms=166 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:52:04] [TELEM]  seq=3450 utc=1796032324 tv=1 age_ms=141 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:52:06] [TELEM]  seq=3451 utc=1796032326 tv=1 age_ms=167 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=222 temp_x10=273 relay=0
+[17:52:08] [TELEM]  seq=3452 utc=1796032328 tv=1 age_ms=142 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:52:08] [CMD ->] SD
+[17:52:09] [STATUS] SD state=OK clk=1 arch_id=3452 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:52:10] [TELEM]  seq=3453 utc=1796032330 tv=1 age_ms=139 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:52:12] [TELEM]  seq=3454 utc=1796032332 tv=1 age_ms=167 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:52:14] [TELEM]  seq=3455 utc=1796032334 tv=1 age_ms=167 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:52:16] [TELEM]  seq=3456 utc=1796032336 tv=1 age_ms=142 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:52:18] [TELEM]  seq=3457 utc=1796032338 tv=1 age_ms=476 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=221 temp_x10=273 relay=0
+[17:52:18] [CMD ->] SD
+[17:52:19] [STATUS] SD state=OK clk=1 arch_id=3457 pend=1 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:52:20] [TELEM]  seq=3458 utc=1796032340 tv=1 age_ms=167 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:52:22] [TELEM]  seq=3459 utc=1796032342 tv=1 age_ms=142 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:52:24] [TELEM]  seq=3460 utc=1796032344 tv=1 age_ms=168 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:52:26] [TELEM]  seq=3461 utc=1796032346 tv=1 age_ms=143 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:52:28] [TELEM]  seq=3462 utc=1796032348 tv=1 age_ms=169 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=220 temp_x10=273 relay=0
+[17:52:28] [CMD ->] SD
+[17:52:28] [STATUS] SD state=OK clk=1 arch_id=3462 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:52:28] [CMD ->] STATUS
+[17:52:29] [STATUS] STATUS sensor=OK hum_x10=220 temp_x10=273 relay=0 mode=AUTO period_ms=2000 on_x10=310 off_x10=305 rtc=OK utc=1796032348 boots=8 iwdg=0 sd=OK
+[17:52:29] [CMD ->] TIME
+[17:52:29] [STATUS] TIME utc=1796032348 valid=1 lse=1 vbat=1 boots=8 iwdg=0 bdcr=0x00008103
+[17:52:29] === [阶段 C] 关键验收指标汇总 ===
+[17:52:29] 初始 VERSION        : VERSION fw=2.1.0 ota=CONFIRMED attempts=0 err=0
+[17:52:29] 初始 TIME           : TIME utc=1796032258 valid=1 lse=1 vbat=1 boots=8 iwdg=0 bdcr=0x00008103
+[17:52:29] 结束 TIME           : TIME utc=1796032348 valid=1 lse=1 vbat=1 boots=8 iwdg=0 bdcr=0x00008103
+[17:52:29] 初始 STATUS         : STATUS sensor=OK hum_x10=221 temp_x10=273 relay=0 mode=AUTO period_ms=2000 on_x10=310 off_x10=305 rtc=OK utc=1796032258 boots=8 iwdg=0 sd=OK
+[17:52:29] 结束 STATUS         : STATUS sensor=OK hum_x10=220 temp_x10=273 relay=0 mode=AUTO period_ms=2000 on_x10=310 off_x10=305 rtc=OK utc=1796032348 boots=8 iwdg=0 sd=OK
+[17:52:29] 初始 SD             : SD state=OK clk=1 arch_id=3312 pend=14 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:52:29] 实时起跑 SD         : SD state=OK clk=1 arch_id=3312 pend=97 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:52:29] 结束 SD             : SD state=OK clk=1 arch_id=3462 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:52:29] 共回发 ACK 次数     : 274
+[17:52:29] 阶段 B 实时遥测     : 166 条, 平均间隔 0.43 s (min=0.15s, max=2.33s)
+[17:52:29] SD arch_id 轨迹     : 3312 -> 3362 -> 3437 -> 3442 -> 3447 -> 3452 -> 3457 -> 3462
+[17:52:29] SD pend 轨迹        : 97 -> 72 -> 0 -> 0 -> 0 -> 0 -> 1 -> 0
+[17:52:29] 检查项 [VERSION fw=2.1.0 & CONFIRMED]: PASS
+[17:52:29] 检查项 [排空进入 replay=0 & seq>3296]: PASS
+[17:52:29] 检查项 [阶段 B 实时遥测 >= 28 条]: PASS
+[17:52:29] 检查项 [阶段 B 平均间隔 1.8s~2.3s]: FAIL
+[17:52:29] 检查项 [SD 全程 state=OK]: PASS
+[17:52:29] 检查项 [SD 全程 clk=1]: PASS
+[17:52:29] 检查项 [SD 全程 trunc=0]: PASS
+[17:52:29] 检查项 [SD 全程 ioerr=0]: PASS
+[17:52:29] 检查项 [SD 全程 gap=0]: PASS
+[17:52:29] 检查项 [arch_id 突破 3296 且阶段 B 有增量]: PASS
+[17:52:29] 检查项 [TIME lse=1 & valid=1 & iwdg=0]: PASS
+[17:52:29] 最终状态: arch_id=3312->3462, pend=0, free_mb=29827, iwdg=0
+[17:52:29] 最终结论: 部分验收项未达标！
+[17:52:29] 正在关闭临时启动的 Broker (PID=9508) ...
+[17:52:29] 临时 Broker 已关闭，1883 端口已释放。

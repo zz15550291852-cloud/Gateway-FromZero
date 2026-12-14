@@ -1,0 +1,23 @@
+[11:49:46] 检测到 1883 端口已有外部 Broker 在运行，直接复用。
+[11:49:46] === 接续确认当前在线版本为 v1.1.1 CONFIRMED ===
+[11:49:49] [MQTT DATA] seq=7855 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=151 temp_x10=262 relay=0
+[11:49:49] [CMD -> gw/01/cmd] VERSION
+[11:49:49] [MQTT STATUS] VERSION fw=1.1.1 ota=CONFIRMED attempts=0 err=0
+[11:49:49] [PASS] v1.1.1 升级与转正状态确认: VERSION fw=1.1.1 ota=CONFIRMED attempts=0 err=0
+[11:49:49] === 阶段 3：远程推送坏固件 v1.1.9，实机验证 3 次崩溃自动回滚至 v1.1.1 ===
+[11:49:49] 准备推送固件 ota_v1_1_9_crash.bin: version=1.1.9, size=67956B, SP=0x20020000, Reset=0x08017109
+[11:49:49] [MQTT DATA] seq=7856 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=151 temp_x10=262 relay=0
+[11:49:49] [MQTT DATA] seq=7857 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=152 temp_x10=262 relay=0
+[11:49:50] [CMD -> gw/01/cmd] OTA 6000
+[11:49:50] [MQTT STATUS] OTA result=START port=6000
+[11:49:50] [MQTT DATA] seq=7858 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=154 temp_x10=263 relay=0
+[11:50:37] [MQTT STATUS] OTA result=REBOOT version=1.1.9 size=67956 retries=[3,0,0,0]
+[11:50:37] OTA 传输完成并确认重启回执=True
+[11:50:37] v1.1.9 将在开机 3.5s 自动重启，连续 3 次失败后自动从 Slot B 回滚 v1.1.1，等待约 50~75 秒...
+[11:51:47] [MQTT DATA] seq=7858 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=154 temp_x10=263 relay=0
+[11:51:47] [CMD -> gw/01/cmd] VERSION
+[11:51:47] [MQTT STATUS] VERSION fw=1.1.1 ota=IDLE attempts=0 err=6
+[11:51:47] [PASS] 3 次崩溃自动回滚真机验收通过: VERSION fw=1.1.1 ota=IDLE attempts=0 err=6
+[11:51:47] [CMD -> gw/01/cmd] STATUS
+[11:51:47] [MQTT STATUS] STATUS sensor=OK hum_x10=211 temp_x10=276 relay=0 mode=AUTO period_ms=2000 on_x10=310 off_x10=305
+[11:51:47] [PASS] 回滚后网关采集业务正常: STATUS sensor=OK hum_x10=211 temp_x10=276 relay=0 mode=AUTO period_ms=2000 on_x10=310 off_x10=305

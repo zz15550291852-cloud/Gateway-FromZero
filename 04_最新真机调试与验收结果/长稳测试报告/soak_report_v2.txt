@@ -1,0 +1,35 @@
+================ 网关长时间稳定性测试报告 ================
+生成时间: 2026-11-25 16:17:58.838
+初始状态: STATUS sensor=OK hum_x10=193 temp_x10=275 relay=0 mode=AUTO period_ms=2000 on_x10=310 off_x10=305
+恢复2s后状态: None
+结束状态: STATUS sensor=OK hum_x10=192 temp_x10=275 relay=0 mode=AUTO period_ms=2000 on_x10=310 off_x10=305
+
+--- 阶段 1：10s 长周期分段喂狗验证（约 65s） ---
+时间窗口: None ~ None
+串口 VALID: 0 条 (总串口行 0)
+温湿度范围: temp_x10=[None, None] hum_x10=[None, None] | last_relay=None (变化 0 次)
+MQTT telemetry: 0 条 | seq=None..None | 跳号=0 重复=0 replay=0
+丢弃计数最大值: queue_drop=0 cache_drop=0
+STACK 采样次数: 0 | 首次=None | 末次=None | 全局最小=None
+串口异常/事件计数: reset=0, sensor_fail=0, mqtt_retry=0, mqtt_resend=0, mqtt_stale_puback=0, flash_error=0, flash_erase=0, w5500_tcp=0, w5500_probe_fail=0
+
+--- 阶段 2：30 分钟（1800s）只读长稳拷机（2s 周期） ---
+时间窗口: 2026-11-25 15:47:57.542 ~ 2026-11-25 16:17:57.793
+串口 VALID: 903 条 (总串口行 1047)
+串口采样间隔(ms): min=1956.81 avg=1995.41 p95=2020.19 max=2038.78 | 偏离>10%次数=0
+温湿度范围: temp_x10=[275, 277] hum_x10=[190, 213] | last_relay=0 (变化 0 次)
+MQTT telemetry: 915 条 | seq=5957..6859 | 跳号=0 重复=12 replay=0
+丢弃计数最大值: queue_drop=0 cache_drop=0
+MQTT age_ms: min=103.0 avg=330.38 p95=972.0 max=10462.0
+MQTT 接收间隔(ms): min=127.16 avg=1969.26 p95=2200.61 max=10303.17
+上位机 ACK 匹配: 915 条 | 延迟(ms) min=5.45 avg=62.31 p95=111.55 max=120.29
+STACK 采样次数: 121 | 首次={'led': 384, 'sample': 960, 'network': 1752, 'watchdog': 320, 'display': 780} | 末次={'led': 384, 'sample': 960, 'network': 1552, 'watchdog': 320, 'display': 780} | 全局最小={'led': 384, 'sample': 960, 'network': 1552, 'watchdog': 320, 'display': 780}
+串口异常/事件计数: reset=0, sensor_fail=0, mqtt_retry=6, mqtt_resend=8, mqtt_stale_puback=1, flash_error=0, flash_erase=0, w5500_tcp=2, w5500_probe_fail=0
+  [mqtt_retry 样例] [2026-11-25 15:53:56.757] MQTT retry in 5s reason=telemetry_send_failed seq=0 packet_id=0 ; [2026-11-25 16:00:26.129] MQTT retry in 5s reason=invalid_mqtt_header seq=6332 packet_id=197 ; [2026-11-25 16:06:23.041] MQTT retry in 5s reason=telemetry_send_failed seq=0 packet_id=0
+  [mqtt_resend 样例] [2026-11-25 15:48:04.697] MQTT resend reason=viewer_ack_timeout seq=5958 ; [2026-11-25 15:48:10.069] MQTT resend reason=viewer_ack_timeout seq=5960 ; [2026-11-25 15:48:38.571] MQTT resend reason=viewer_ack_timeout seq=5975
+  [mqtt_stale_puback 样例] [2026-11-25 16:15:55.854] MQTT ignored stale PUBACK id=356 expected=178
+  [w5500_tcp 样例] [2026-11-25 15:53:56.757] W5500 TCP send-pending a=0x7A1A b=0x7B0D ; [2026-11-25 16:06:23.041] W5500 TCP send-pending a=0x51B8 b=0x51BB
+
+原始串口日志: ./soak_serial_v2.log
+原始MQTT日志: ./soak_mqtt_v2.log
+结构化汇总:   ./soak_summary_v2.json

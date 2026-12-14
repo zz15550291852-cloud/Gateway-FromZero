@@ -1,0 +1,225 @@
+{
+  "generated_at": "2026-11-25 16:17:58.838",
+  "initial_status": "STATUS sensor=OK hum_x10=193 temp_x10=275 relay=0 mode=AUTO period_ms=2000 on_x10=310 off_x10=305",
+  "mid_status": null,
+  "final_status": "STATUS sensor=OK hum_x10=192 temp_x10=275 relay=0 mode=AUTO period_ms=2000 on_x10=310 off_x10=305",
+  "phase1": {
+    "name": "phase1_10s_watchdog",
+    "expected_period_ms": 10000,
+    "start_time": null,
+    "end_time": null,
+    "serial": {
+      "total_lines": 0,
+      "valid_count": 0,
+      "intervals_ms": null,
+      "interval_outliers": 0,
+      "hum_x10_range": [
+        null,
+        null
+      ],
+      "temp_x10_range": [
+        null,
+        null
+      ],
+      "last_relay": null,
+      "relay_changes": 0,
+      "anomalies": {
+        "reset": {
+          "count": 0,
+          "samples": []
+        },
+        "sensor_fail": {
+          "count": 0,
+          "samples": []
+        },
+        "mqtt_retry": {
+          "count": 0,
+          "samples": []
+        },
+        "mqtt_resend": {
+          "count": 0,
+          "samples": []
+        },
+        "mqtt_stale_puback": {
+          "count": 0,
+          "samples": []
+        },
+        "flash_error": {
+          "count": 0,
+          "samples": []
+        },
+        "flash_erase": {
+          "count": 0,
+          "samples": []
+        },
+        "w5500_tcp": {
+          "count": 0,
+          "samples": []
+        },
+        "w5500_probe_fail": {
+          "count": 0,
+          "samples": []
+        }
+      },
+      "stack_samples": 0,
+      "stack_first": null,
+      "stack_last": null,
+      "stack_min": null
+    },
+    "mqtt": {
+      "telemetry_count": 0,
+      "first_seq": null,
+      "last_seq": null,
+      "seq_jumps": 0,
+      "seq_dups": 0,
+      "replay_count": 0,
+      "max_queue_drop": 0,
+      "max_cache_drop": 0,
+      "age_ms": null,
+      "intervals_ms": null,
+      "ack_matched": 0,
+      "ack_latency_ms": null
+    }
+  },
+  "phase2": {
+    "name": "phase2_30m_soak",
+    "expected_period_ms": 2000,
+    "start_time": "2026-11-25 15:47:57.542",
+    "end_time": "2026-11-25 16:17:57.793",
+    "serial": {
+      "total_lines": 1047,
+      "valid_count": 903,
+      "intervals_ms": {
+        "count": 902,
+        "min": 1956.81,
+        "avg": 1995.41,
+        "p95": 2020.19,
+        "max": 2038.78
+      },
+      "interval_outliers": 0,
+      "hum_x10_range": [
+        190,
+        213
+      ],
+      "temp_x10_range": [
+        275,
+        277
+      ],
+      "last_relay": 0,
+      "relay_changes": 0,
+      "anomalies": {
+        "reset": {
+          "count": 0,
+          "samples": []
+        },
+        "sensor_fail": {
+          "count": 0,
+          "samples": []
+        },
+        "mqtt_retry": {
+          "count": 6,
+          "samples": [
+            "[2026-11-25 15:53:56.757] MQTT retry in 5s reason=telemetry_send_failed seq=0 packet_id=0",
+            "[2026-11-25 16:00:26.129] MQTT retry in 5s reason=invalid_mqtt_header seq=6332 packet_id=197",
+            "[2026-11-25 16:06:23.041] MQTT retry in 5s reason=telemetry_send_failed seq=0 packet_id=0",
+            "[2026-11-25 16:09:40.711] MQTT retry in 5s reason=unexpected_mqtt_packet seq=6610 packet_id=100",
+            "[2026-11-25 16:10:04.611] MQTT retry in 5s reason=invalid_connack seq=6622 packet_id=13",
+            "[2026-11-25 16:16:00.818] MQTT retry in 5s reason=broker_ack_timeout seq=6798 packet_id=178"
+          ]
+        },
+        "mqtt_resend": {
+          "count": 8,
+          "samples": [
+            "[2026-11-25 15:48:04.697] MQTT resend reason=viewer_ack_timeout seq=5958",
+            "[2026-11-25 15:48:10.069] MQTT resend reason=viewer_ack_timeout seq=5960",
+            "[2026-11-25 15:48:38.571] MQTT resend reason=viewer_ack_timeout seq=5975",
+            "[2026-11-25 15:48:44.085] MQTT resend reason=viewer_ack_timeout seq=5977",
+            "[2026-11-25 15:52:04.101] MQTT resend reason=viewer_ack_timeout seq=6078",
+            "[2026-11-25 15:57:11.339] MQTT resend reason=viewer_ack_timeout seq=6232",
+            "[2026-11-25 16:05:58.075] MQTT resend reason=viewer_ack_timeout seq=6496",
+            "[2026-11-25 16:10:21.572] MQTT resend reason=viewer_ack_timeout seq=6628"
+          ]
+        },
+        "mqtt_stale_puback": {
+          "count": 1,
+          "samples": [
+            "[2026-11-25 16:15:55.854] MQTT ignored stale PUBACK id=356 expected=178"
+          ]
+        },
+        "flash_error": {
+          "count": 0,
+          "samples": []
+        },
+        "flash_erase": {
+          "count": 0,
+          "samples": []
+        },
+        "w5500_tcp": {
+          "count": 2,
+          "samples": [
+            "[2026-11-25 15:53:56.757] W5500 TCP send-pending a=0x7A1A b=0x7B0D",
+            "[2026-11-25 16:06:23.041] W5500 TCP send-pending a=0x51B8 b=0x51BB"
+          ]
+        },
+        "w5500_probe_fail": {
+          "count": 0,
+          "samples": []
+        }
+      },
+      "stack_samples": 121,
+      "stack_first": {
+        "led": 384,
+        "sample": 960,
+        "network": 1752,
+        "watchdog": 320,
+        "display": 780
+      },
+      "stack_last": {
+        "led": 384,
+        "sample": 960,
+        "network": 1552,
+        "watchdog": 320,
+        "display": 780
+      },
+      "stack_min": {
+        "led": 384,
+        "sample": 960,
+        "network": 1552,
+        "watchdog": 320,
+        "display": 780
+      }
+    },
+    "mqtt": {
+      "telemetry_count": 915,
+      "first_seq": 5957,
+      "last_seq": 6859,
+      "seq_jumps": 0,
+      "seq_dups": 12,
+      "replay_count": 0,
+      "max_queue_drop": 0,
+      "max_cache_drop": 0,
+      "age_ms": {
+        "count": 915,
+        "min": 103.0,
+        "avg": 330.38,
+        "p95": 972.0,
+        "max": 10462.0
+      },
+      "intervals_ms": {
+        "count": 914,
+        "min": 127.16,
+        "avg": 1969.26,
+        "p95": 2200.61,
+        "max": 10303.17
+      },
+      "ack_matched": 915,
+      "ack_latency_ms": {
+        "count": 915,
+        "min": 5.45,
+        "avg": 62.31,
+        "p95": 111.55,
+        "max": 120.29
+      }
+    }
+  }
+}

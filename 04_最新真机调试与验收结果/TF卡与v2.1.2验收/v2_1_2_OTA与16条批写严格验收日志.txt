@@ -1,0 +1,202 @@
+[19:12:27] === v2.1.2 远程 OTA + RTC 校验 + 16 条批写严格零 FAIL 验收开始 ===
+[19:12:27] 镜像校验通过: Gateway_FromZero.bin, size=109712 B, SP=0x20020000, Reset=0x0801B149, CRC32=0x2B831B09
+[19:12:28] 192.168.10.100:1883 未检测到 Broker，正在临时启动 gateway_mqtt.py --broker ...
+[19:12:29] 临时 Broker 已就绪 (PID=28028)。
+[19:12:29] [MQTT] 已连接 192.168.10.100:1883 并订阅 gw/01/telemetry(QoS1), gw/01/status(QoS0)
+[19:12:29] --- [阶段 1] 升级前基线确认 ---
+[19:12:29] [CMD ->] VERSION
+[19:12:31] [TELEM]  seq=4609 utc=1796034825 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=215 temp_x10=276 relay=0
+[19:12:31] [TELEM]  seq=4610 utc=1796034827 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=220 temp_x10=275 relay=0
+[19:12:31] [TELEM]  seq=4611 utc=1796037104 tv=1 age_ms=47133 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=231 temp_x10=272 relay=0
+[19:12:32] [TELEM]  seq=4612 utc=1796037106 tv=1 age_ms=45286 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=229 temp_x10=272 relay=0
+[19:12:32] [TELEM]  seq=4613 utc=1796037108 tv=1 age_ms=43439 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=228 temp_x10=272 relay=0
+[19:12:32] [TELEM]  seq=4614 utc=1796037110 tv=1 age_ms=41592 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=227 temp_x10=272 relay=0
+[19:12:32] [TELEM]  seq=4615 utc=1796037112 tv=1 age_ms=39745 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=229 temp_x10=272 relay=0
+[19:12:32] [TELEM]  seq=4616 utc=1796037114 tv=1 age_ms=37898 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=230 temp_x10=272 relay=0
+[19:12:32] [TELEM]  seq=4617 utc=1796037116 tv=1 age_ms=36060 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=229 temp_x10=272 relay=0
+[19:12:33] [TELEM]  seq=4618 utc=1796037118 tv=1 age_ms=34282 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=228 temp_x10=272 relay=0
+[19:12:33] [TELEM]  seq=4619 utc=1796037120 tv=1 age_ms=32452 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=228 temp_x10=271 relay=0
+[19:12:33] [TELEM]  seq=4620 utc=1796037122 tv=1 age_ms=30605 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=232 temp_x10=272 relay=0
+[19:12:33] [TELEM]  seq=4621 utc=1796037124 tv=1 age_ms=28758 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=234 temp_x10=272 relay=0
+[19:12:33] [TELEM]  seq=4622 utc=1796037126 tv=1 age_ms=26911 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=233 temp_x10=272 relay=0
+[19:12:33] [TELEM]  seq=4623 utc=1796037128 tv=1 age_ms=25064 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=232 temp_x10=272 relay=0
+[19:12:34] [TELEM]  seq=4624 utc=1796037130 tv=1 age_ms=23217 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=229 temp_x10=272 relay=0
+[19:12:34] [TELEM]  seq=4625 utc=1796037132 tv=1 age_ms=21370 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=227 temp_x10=271 relay=0
+[19:12:34] [TELEM]  seq=4626 utc=1796037134 tv=1 age_ms=19523 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=225 temp_x10=272 relay=0
+[19:12:34] [TELEM]  seq=4627 utc=1796037136 tv=1 age_ms=17676 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=224 temp_x10=272 relay=0
+[19:12:34] [CMD ->] VERSION
+[19:12:34] [STATUS] VERSION fw=2.1.1 ota=CONFIRMED attempts=0 err=0
+[19:12:34] 基线版本: VERSION fw=2.1.1 ota=CONFIRMED attempts=0 err=0
+[19:12:34] --- [阶段 2] 远程 OTA 推送 v2.1.2 ---
+[19:12:34] [OTA-SRV] 正在监听 192.168.10.100:6000，总超时 180s ...
+[19:12:34] [CMD ->] OTA 6000
+[19:12:34] [STATUS] OTA result=START port=6000
+[19:12:34] [TELEM]  seq=4628 utc=1796037138 tv=1 age_ms=15864 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=224 temp_x10=271 relay=0
+[19:12:34] [OTA-SRV] 板子已连接: ('192.168.10.50', 40000)
+[19:12:34] [OTA-SRV] 已发送固件头: size=109712B, CRC32=0x2B831B09
+[19:12:34] [OTA-SRV] 推送进度: 256/109712 B (  0.2%)
+[19:12:41] [OTA-SRV] 推送进度: 11008/109712 B ( 10.0%)
+[19:12:47] [OTA-SRV] 推送进度: 22016/109712 B ( 20.1%)
+[19:12:53] [OTA-SRV] 推送进度: 33024/109712 B ( 30.1%)
+[19:13:00] [OTA-SRV] 推送进度: 44032/109712 B ( 40.1%)
+[19:13:06] [OTA-SRV] 推送进度: 55040/109712 B ( 50.2%)
+[19:13:12] [OTA-SRV] 推送进度: 65792/109712 B ( 60.0%)
+[19:13:19] [OTA-SRV] 推送进度: 76800/109712 B ( 70.0%)
+[19:13:25] [OTA-SRV] 推送进度: 87808/109712 B ( 80.0%)
+[19:13:32] [OTA-SRV] 推送进度: 98816/109712 B ( 90.1%)
+[19:13:38] [OTA-SRV] 推送进度: 109568/109712 B ( 99.9%)
+[19:13:38] [OTA-SRV] 推送进度: 109568/109712 B ( 99.9%)
+[19:13:38] [OTA-SRV] 推送进度: 109712/109712 B (100.0%)
+[19:13:48] [OTA-SRV] 推送进度: 109712/109712 B (100.0%)
+[19:13:48] [OTA-SRV] 收到 DONE，板子校验全包通过并准备重启！总耗时 73.75s
+[19:13:48] [STATUS] OTA result=REBOOT version=2.1.2 size=109712 retries=[0,0,0,0]
+[19:13:49] OTA 传输完成，耗时 73.91s，进入 Bootloader 搬运与 15s 转正等待期...
+[19:13:49] --- [阶段 3] 等待新固件上线并转正 (fw=2.1.2, ota=CONFIRMED) ---
+[19:13:49] [CMD ->] VERSION
+[19:13:53] [CMD ->] VERSION
+[19:13:57] [CMD ->] VERSION
+[19:14:02] [CMD ->] VERSION
+[19:14:06] [CMD ->] VERSION
+[19:14:10] [CMD ->] VERSION
+[19:14:14] [CMD ->] VERSION
+[19:14:18] [CMD ->] VERSION
+[19:14:22] [CMD ->] VERSION
+[19:14:26] [CMD ->] VERSION
+[19:14:30] [CMD ->] VERSION
+[19:14:34] [CMD ->] VERSION
+[19:14:38] [CMD ->] VERSION
+[19:14:42] [CMD ->] VERSION
+[19:14:47] [CMD ->] VERSION
+[19:14:48] [TELEM]  seq=4628 utc=1796037138 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=224 temp_x10=271 relay=0
+[19:14:48] [TELEM]  seq=4629 utc=1796037140 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=222 temp_x10=271 relay=0
+[19:14:48] [TELEM]  seq=4630 utc=1796037142 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=221 temp_x10=272 relay=0
+[19:14:48] [TELEM]  seq=4631 utc=1796037144 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=220 temp_x10=272 relay=0
+[19:14:48] [TELEM]  seq=4632 utc=1796037146 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=219 temp_x10=272 relay=0
+[19:14:49] [TELEM]  seq=4633 utc=1796037148 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=218 temp_x10=272 relay=0
+[19:14:49] [TELEM]  seq=4634 utc=1796037150 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=217 temp_x10=272 relay=0
+[19:14:49] [TELEM]  seq=4635 utc=1796037152 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=216 temp_x10=272 relay=0
+[19:14:49] [TELEM]  seq=4636 utc=1796037281 tv=1 age_ms=7844 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=209 temp_x10=272 relay=0
+[19:14:49] [TELEM]  seq=4637 utc=1796037283 tv=1 age_ms=6010 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=209 temp_x10=272 relay=0
+[19:14:49] [TELEM]  seq=4638 utc=1796037285 tv=1 age_ms=4232 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=209 temp_x10=272 relay=0
+[19:14:50] [TELEM]  seq=4639 utc=1796037287 tv=1 age_ms=2402 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=210 temp_x10=271 relay=0
+[19:14:50] [TELEM]  seq=4640 utc=1796037289 tv=1 age_ms=555 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=210 temp_x10=272 relay=0
+[19:14:51] [CMD ->] VERSION
+[19:14:51] [STATUS] VERSION fw=2.1.2 ota=TRIAL_BOOT attempts=1 err=0
+[19:14:52] [TELEM]  seq=4641 utc=1796037291 tv=1 age_ms=454 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=209 temp_x10=271 relay=0
+[19:14:53] [TELEM]  seq=4642 utc=1796037293 tv=1 age_ms=174 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=210 temp_x10=271 relay=0
+[19:14:55] [CMD ->] VERSION
+[19:14:55] [STATUS] VERSION fw=2.1.2 ota=TRIAL_BOOT attempts=1 err=0
+[19:14:55] [TELEM]  seq=4643 utc=1796037295 tv=1 age_ms=185 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=210 temp_x10=272 relay=0
+[19:14:57] [TELEM]  seq=4644 utc=1796037297 tv=1 age_ms=169 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=210 temp_x10=272 relay=0
+[19:14:59] [CMD ->] VERSION
+[19:14:59] [STATUS] VERSION fw=2.1.2 ota=CONFIRMED attempts=0 err=0
+[19:14:59] 新固件已转正上线: VERSION fw=2.1.2 ota=CONFIRMED attempts=0 err=0
+[19:14:59] --- [阶段 4] RTC 非法时间拦截 + 合法校时与互斥锁无阻塞验证 ---
+[19:14:59] [CMD ->] TIME 1000
+[19:14:59] [STATUS] TIME result=INVALID range=2025-2099
+[19:14:59] [CMD ->] TIME 1796037299
+[19:14:59] [STATUS] TIME result=OK utc=1796037299 valid=1
+[19:14:59] [TELEM]  seq=4645 utc=1796037299 tv=1 age_ms=170 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=210 temp_x10=271 relay=0
+[19:15:00] [CMD ->] TIME
+[19:15:01] [STATUS] TIME utc=1796037300 valid=1 lse=1 vbat=1 boots=26 iwdg=0 bdcr=0x00008103
+[19:15:01] --- [阶段 5] 排空重放/积压，等待进入稳态 (连续 2 条 age_ms < 1500) ---
+[19:15:01] [TELEM]  seq=4646 utc=1796037301 tv=1 age_ms=170 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=209 temp_x10=272 relay=0
+[19:15:01] 已进入 2s 准实时稳态，开始 75 秒稳态与 16 条批写严格观测...
+[19:15:01] [CMD ->] SD
+[19:15:01] [STATUS] SD state=OK clk=1 arch_id=4635 pend=11 gap=0 trunc=0 ioerr=0 free_mb=29827
+[19:15:03] [TELEM]  seq=4647 utc=1796037303 tv=1 age_ms=170 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=209 temp_x10=271 relay=0
+[19:15:05] [TELEM]  seq=4648 utc=1796037305 tv=1 age_ms=145 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=209 temp_x10=272 relay=0
+[19:15:07] [CMD ->] SD
+[19:15:07] [STATUS] SD state=OK clk=1 arch_id=4635 pend=13 gap=0 trunc=0 ioerr=0 free_mb=29827
+[19:15:07] [TELEM]  seq=4649 utc=1796037307 tv=1 age_ms=143 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=209 temp_x10=272 relay=0
+[19:15:09] [TELEM]  seq=4650 utc=1796037309 tv=1 age_ms=171 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=209 temp_x10=271 relay=0
+[19:15:11] [TELEM]  seq=4651 utc=1796037311 tv=1 age_ms=143 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=209 temp_x10=272 relay=0
+[19:15:12] [CMD ->] SD
+[19:15:12] [STATUS] SD state=OK clk=1 arch_id=4651 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[19:15:13] [TELEM]  seq=4652 utc=1796037313 tv=1 age_ms=143 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=209 temp_x10=272 relay=0
+[19:15:15] [TELEM]  seq=4653 utc=1796037315 tv=1 age_ms=171 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=209 temp_x10=271 relay=0
+[19:15:17] [CMD ->] SD
+[19:15:17] [STATUS] SD state=OK clk=1 arch_id=4651 pend=2 gap=0 trunc=0 ioerr=0 free_mb=29827
+[19:15:17] [TELEM]  seq=4654 utc=1796037317 tv=1 age_ms=145 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=209 temp_x10=271 relay=0
+[19:15:19] [TELEM]  seq=4655 utc=1796037319 tv=1 age_ms=151 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=209 temp_x10=271 relay=0
+[19:15:21] [TELEM]  seq=4656 utc=1796037321 tv=1 age_ms=157 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=209 temp_x10=272 relay=0
+[19:15:22] [CMD ->] SD
+[19:15:22] [STATUS] SD state=OK clk=1 arch_id=4651 pend=5 gap=0 trunc=0 ioerr=0 free_mb=29827
+[19:15:24] [TELEM]  seq=4657 utc=1796037323 tv=1 age_ms=490 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=272 relay=0
+[19:15:25] [TELEM]  seq=4658 utc=1796037325 tv=1 age_ms=177 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=209 temp_x10=272 relay=0
+[19:15:27] [CMD ->] SD
+[19:15:27] [STATUS] SD state=OK clk=1 arch_id=4651 pend=7 gap=0 trunc=0 ioerr=0 free_mb=29827
+[19:15:27] [TELEM]  seq=4659 utc=1796037327 tv=1 age_ms=174 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=271 relay=0
+[19:15:29] [TELEM]  seq=4660 utc=1796037329 tv=1 age_ms=149 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=272 relay=0
+[19:15:31] [TELEM]  seq=4661 utc=1796037331 tv=1 age_ms=175 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=271 relay=0
+[19:15:32] [CMD ->] SD
+[19:15:32] [STATUS] SD state=OK clk=1 arch_id=4651 pend=10 gap=0 trunc=0 ioerr=0 free_mb=29827
+[19:15:33] [TELEM]  seq=4662 utc=1796037333 tv=1 age_ms=173 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=272 relay=0
+[19:15:35] [TELEM]  seq=4663 utc=1796037335 tv=1 age_ms=147 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=272 relay=0
+[19:15:36] [CMD ->] SD
+[19:15:37] [STATUS] SD state=OK clk=1 arch_id=4651 pend=12 gap=0 trunc=0 ioerr=0 free_mb=29827
+[19:15:37] [TELEM]  seq=4664 utc=1796037337 tv=1 age_ms=143 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=272 relay=0
+[19:15:39] [TELEM]  seq=4665 utc=1796037339 tv=1 age_ms=171 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=271 relay=0
+[19:15:41] [TELEM]  seq=4666 utc=1796037341 tv=1 age_ms=170 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=272 relay=0
+[19:15:42] [CMD ->] SD
+[19:15:42] [STATUS] SD state=OK clk=1 arch_id=4651 pend=15 gap=0 trunc=0 ioerr=0 free_mb=29827
+[19:15:43] [TELEM]  seq=4667 utc=1796037343 tv=1 age_ms=144 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=271 relay=0
+[19:15:45] [TELEM]  seq=4668 utc=1796037345 tv=1 age_ms=172 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=272 relay=0
+[19:15:47] [CMD ->] SD
+[19:15:47] [STATUS] SD state=OK clk=1 arch_id=4667 pend=1 gap=0 trunc=0 ioerr=0 free_mb=29827
+[19:15:47] [TELEM]  seq=4669 utc=1796037347 tv=1 age_ms=170 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=271 relay=0
+[19:15:49] [TELEM]  seq=4670 utc=1796037349 tv=1 age_ms=176 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=271 relay=0
+[19:15:51] [TELEM]  seq=4671 utc=1796037351 tv=1 age_ms=182 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=207 temp_x10=271 relay=0
+[19:15:52] [CMD ->] SD
+[19:15:52] [STATUS] SD state=OK clk=1 arch_id=4667 pend=4 gap=0 trunc=0 ioerr=0 free_mb=29827
+[19:15:53] [TELEM]  seq=4672 utc=1796037353 tv=1 age_ms=156 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=272 relay=0
+[19:15:56] [TELEM]  seq=4673 utc=1796037355 tv=1 age_ms=494 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=271 relay=0
+[19:15:57] [CMD ->] SD
+[19:15:57] [STATUS] SD state=OK clk=1 arch_id=4667 pend=6 gap=0 trunc=0 ioerr=0 free_mb=29827
+[19:15:57] [TELEM]  seq=4674 utc=1796037357 tv=1 age_ms=185 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=271 relay=0
+[19:15:59] [TELEM]  seq=4675 utc=1796037359 tv=1 age_ms=169 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=272 relay=0
+[19:16:01] [TELEM]  seq=4676 utc=1796037361 tv=1 age_ms=144 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=271 relay=0
+[19:16:02] [CMD ->] SD
+[19:16:02] [STATUS] SD state=OK clk=1 arch_id=4667 pend=9 gap=0 trunc=0 ioerr=0 free_mb=29827
+[19:16:03] [TELEM]  seq=4677 utc=1796037363 tv=1 age_ms=143 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=271 relay=0
+[19:16:05] [TELEM]  seq=4678 utc=1796037365 tv=1 age_ms=171 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=271 relay=0
+[19:16:06] [CMD ->] SD
+[19:16:07] [STATUS] SD state=OK clk=1 arch_id=4667 pend=11 gap=0 trunc=0 ioerr=0 free_mb=29827
+[19:16:07] [TELEM]  seq=4679 utc=1796037367 tv=1 age_ms=171 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=207 temp_x10=271 relay=0
+[19:16:09] [TELEM]  seq=4680 utc=1796037369 tv=1 age_ms=145 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=271 relay=0
+[19:16:11] [TELEM]  seq=4681 utc=1796037371 tv=1 age_ms=142 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=271 relay=0
+[19:16:11] [CMD ->] SD
+[19:16:12] [STATUS] SD state=OK clk=1 arch_id=4667 pend=14 gap=0 trunc=0 ioerr=0 free_mb=29827
+[19:16:13] [TELEM]  seq=4682 utc=1796037373 tv=1 age_ms=143 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=272 relay=0
+[19:16:15] [TELEM]  seq=4683 utc=1796037375 tv=1 age_ms=149 queue_drop=0 cache_drop=0 replay=0 VALID hum_x10=208 temp_x10=271 relay=0
+[19:16:17] [CMD ->] SD
+[19:16:17] [STATUS] SD state=OK clk=1 arch_id=4683 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[19:16:17] [CMD ->] STATUS
+[19:16:17] [STATUS] STATUS sensor=OK hum_x10=208 temp_x10=271 relay=0 mode=AUTO period_ms=2000 on_x10=310 off_x10=305 rtc=OK utc=1796037376 boots=26 iwdg=0 sd=OK
+[19:16:17] [CMD ->] TIME
+[19:16:17] [STATUS] TIME utc=1796037376 valid=1 lse=1 vbat=1 boots=26 iwdg=0 bdcr=0x00008103
+[19:16:17] === [阶段 7] v2.1.2 严格零 FAIL 验收汇总 ===
+[19:16:17] OTA 耗时            : 73.91 s
+[19:16:17] 固件版本            : VERSION fw=2.1.2 ota=CONFIRMED attempts=0 err=0
+[19:16:17] TIME 非法测试回复   : TIME result=INVALID range=2025-2099
+[19:16:17] TIME 校时测试回复   : TIME result=OK utc=1796037299 valid=1
+[19:16:17] 结束 TIME           : TIME utc=1796037376 valid=1 lse=1 vbat=1 boots=26 iwdg=0 bdcr=0x00008103
+[19:16:17] 结束 STATUS         : STATUS sensor=OK hum_x10=208 temp_x10=271 relay=0 mode=AUTO period_ms=2000 on_x10=310 off_x10=305 rtc=OK utc=1796037376 boots=26 iwdg=0 sd=OK
+[19:16:17] 结束 SD             : SD state=OK clk=1 arch_id=4683 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[19:16:17] 稳态遥测            : 37 条, 平均间隔 2.00s (min=1.68s, max=2.33s)
+[19:16:17] SD arch_id 轨迹     : 4635 -> 4635 -> 4651 -> 4651 -> 4651 -> 4651 -> 4651 -> 4651 -> 4651 -> 4667 -> 4667 -> 4667 -> 4667 -> 4667 -> 4667 -> 4683
+[19:16:17] SD pend 轨迹        : 11 -> 13 -> 0 -> 2 -> 5 -> 7 -> 10 -> 12 -> 15 -> 1 -> 4 -> 6 -> 9 -> 11 -> 14 -> 0
+[19:16:17] 批写统计            : max_pend=15, max_arch_jump=16
+[19:16:17] 检查项 [VERSION fw=2.1.2 & CONFIRMED]: PASS
+[19:16:17] 检查项 [TIME 拒绝非法范围 (INVALID)]: PASS
+[19:16:17] 检查项 [TIME 合法校时成功 (OK)]: PASS
+[19:16:17] 检查项 [TIME lse=1 & valid=1 & iwdg=0]: PASS
+[19:16:17] 检查项 [稳态遥测 >= 32 条]: PASS
+[19:16:17] 检查项 [稳态平均间隔 1.85s~2.15s]: PASS
+[19:16:17] 检查项 [SD 全程 state=OK & clk=1]: PASS
+[19:16:17] 检查项 [SD 全程 trunc=0 & ioerr=0 & gap=0]: PASS
+[19:16:17] 检查项 [16条批写攒批现象生效 (max_pend>=8 且单步跳跃>=14)]: PASS
+[19:16:17] 检查项 [总归档增量 >= 16]: PASS
+[19:16:17] 最终结论: v2.1.2 全部 10 项严格真机验收 100% PASS！
+[19:16:17] 正在关闭临时启动的 Broker (PID=28028) ...
+[19:16:17] 临时 Broker 已关闭，1883 端口已释放。

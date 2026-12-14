@@ -1,0 +1,16 @@
+[11:46:30] 检测到 1883 端口已有外部 Broker 在运行，直接复用。
+[11:46:30] === 阶段 1：确认出厂基线固件 v1.1.0 在线 ===
+[11:46:35] [MQTT DATA] seq=7852 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=151 temp_x10=263 relay=0
+[11:46:35] [CMD -> gw/01/cmd] VERSION
+[11:46:35] [MQTT STATUS] VERSION fw=1.1.0 ota=CONFIRMED attempts=0 err=0
+[11:46:35] [PASS] 出厂基线验证通过: VERSION fw=1.1.0 ota=CONFIRMED attempts=0 err=0
+[11:46:35] === 阶段 2：远程 OTA 升级 v1.1.0 -> v1.1.1 并等待 15s 转正 ===
+[11:46:35] 准备推送固件 ota_v1_1_1.bin: version=1.1.1, size=68108B, SP=0x20020000, Reset=0x080171A1
+[11:46:35] [MQTT DATA] seq=7853 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=151 temp_x10=262 relay=0
+[11:46:35] [MQTT DATA] seq=7854 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=151 temp_x10=262 relay=0
+[11:46:35] [CMD -> gw/01/cmd] OTA 6000
+[11:46:35] [MQTT STATUS] OTA result=START port=6000
+[11:46:35] [MQTT DATA] seq=7855 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=151 temp_x10=262 relay=0
+[11:47:22] [MQTT STATUS] OTA result=REBOOT version=1.1.1 size=68108 retries=[0,0,0,0]
+[11:47:22] OTA 传输完成并确认重启回执=True
+[11:47:22] 等待 Bootloader 备份 Slot B + 刷入 v1.1.1 并重连 MQTT...

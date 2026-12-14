@@ -1,0 +1,123 @@
+[17:44:57] === V2.0 模块 B (v2.1.0) 远程 OTA 与 SD 首轮真机验收开始 ===
+[17:44:57] 镜像校验通过: Gateway_FromZero.bin, size=107944 B, SP=0x20020000, Reset=0x0801AAD9, CRC32=0x9F9ADB6D
+[17:44:58] 192.168.10.100:1883 未检测到 Broker，正在临时启动 gateway_mqtt.py --broker ...
+[17:44:59] 临时 Broker 已就绪 (PID=17612)。
+[17:44:59] [MQTT] 已连接 192.168.10.100:1883 并订阅 gw/01/status, gw/01/telemetry
+[17:44:59] --- [阶段 1] 升级前基线确认 (最多等待 20s) ---
+[17:44:59] [CMD ->] VERSION
+[17:44:59] [STATUS] VERSION fw=2.0.2 ota=CONFIRMED attempts=0 err=0
+[17:45:04] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=156 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:45:04] 基线确认完成: telem=True, VERSION fw=2.0.2 ota=CONFIRMED attempts=0 err=0
+[17:45:04] --- [阶段 2] 远程 OTA 推送 v2.1.0 ---
+[17:45:04] [OTA-SRV] 正在监听 192.168.10.100:6000，总超时 180s ...
+[17:45:04] [CMD ->] OTA 6000
+[17:45:04] [STATUS] OTA result=START port=6000
+[17:45:04] [OTA-SRV] 板子已连接: ('192.168.10.50', 40000)
+[17:45:04] [OTA-SRV] 已发送固件头: size=107944B, CRC32=0x9F9ADB6D
+[17:45:04] [OTA-SRV] 推送进度: 256/107944 B (  0.2%)
+[17:45:10] [OTA-SRV] 推送进度: 10752/107944 B ( 10.0%)
+[17:45:17] [OTA-SRV] 推送进度: 21760/107944 B ( 20.2%)
+[17:45:23] [OTA-SRV] 推送进度: 32512/107944 B ( 30.1%)
+[17:45:29] [OTA-SRV] 推送进度: 43264/107944 B ( 40.1%)
+[17:45:35] [OTA-SRV] 推送进度: 54016/107944 B ( 50.0%)
+[17:45:41] [OTA-SRV] 推送进度: 64768/107944 B ( 60.0%)
+[17:45:48] [OTA-SRV] 推送进度: 75520/107944 B ( 70.0%)
+[17:45:54] [OTA-SRV] 推送进度: 86528/107944 B ( 80.2%)
+[17:46:00] [OTA-SRV] 推送进度: 97280/107944 B ( 90.1%)
+[17:46:07] [OTA-SRV] 推送进度: 107944/107944 B (100.0%)
+[17:46:16] [OTA-SRV] 推送进度: 107944/107944 B (100.0%)
+[17:46:16] [OTA-SRV] 收到 DONE，板子校验全包通过并准备重启！总耗时 72.39s
+[17:46:16] [STATUS] OTA result=REBOOT version=2.1.0 size=107944 retries=[0,0,0,0]
+[17:46:18] OTA 传输完成，耗时 72.51s，进入 Bootloader 搬运与 15s 转正等待期...
+[17:46:18] --- [阶段 3] 等待新固件上线并转正 (fw=2.1.0, ota=CONFIRMED) ---
+[17:46:18] [CMD ->] VERSION
+[17:46:22] [CMD ->] VERSION
+[17:46:26] [CMD ->] VERSION
+[17:46:30] [CMD ->] VERSION
+[17:46:34] [CMD ->] VERSION
+[17:46:38] [CMD ->] VERSION
+[17:46:42] [CMD ->] VERSION
+[17:46:46] [CMD ->] VERSION
+[17:46:50] [CMD ->] VERSION
+[17:46:54] [CMD ->] VERSION
+[17:46:58] [CMD ->] VERSION
+[17:47:02] [CMD ->] VERSION
+[17:47:05] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:47:07] [CMD ->] VERSION
+[17:47:07] [STATUS] VERSION fw=2.1.0 ota=TRIAL_BOOT attempts=1 err=0
+[17:47:10] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:47:11] [CMD ->] VERSION
+[17:47:11] [STATUS] VERSION fw=2.1.0 ota=TRIAL_BOOT attempts=1 err=0
+[17:47:15] [CMD ->] VERSION
+[17:47:15] [STATUS] VERSION fw=2.1.0 ota=TRIAL_BOOT attempts=1 err=0
+[17:47:15] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:47:19] [CMD ->] VERSION
+[17:47:23] [CMD ->] VERSION
+[17:47:23] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:47:27] [CMD ->] VERSION
+[17:47:27] [STATUS] VERSION fw=2.1.0 ota=CONFIRMED attempts=0 err=0
+[17:47:27] 新固件已转正上线: VERSION fw=2.1.0 ota=CONFIRMED attempts=0 err=0
+[17:47:27] --- [阶段 4] RTC、STATUS 与 SD 65 秒持续归档观测 ---
+[17:47:27] [CMD ->] TIME
+[17:47:27] [STATUS] TIME utc=1796032047 valid=1 lse=1 vbat=1 boots=8 iwdg=0 bdcr=0x00008103
+[17:47:27] [CMD ->] STATUS
+[17:47:27] [STATUS] STATUS sensor=OK hum_x10=223 temp_x10=273 relay=0 mode=AUTO period_ms=2000 on_x10=310 off_x10=305 rtc=OK utc=1796032047 boots=8 iwdg=0 sd=OK
+[17:47:27] [CMD ->] SD
+[17:47:27] [STATUS] SD state=OK clk=1 arch_id=3296 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:47:28] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:47:33] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:47:37] [CMD ->] SD
+[17:47:38] [STATUS] SD state=OK clk=1 arch_id=3296 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:47:38] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:47:43] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:47:47] [CMD ->] SD
+[17:47:47] [STATUS] SD state=OK clk=1 arch_id=3296 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:47:49] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:47:54] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:47:57] [CMD ->] SD
+[17:47:57] [STATUS] SD state=OK clk=1 arch_id=3296 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:47:59] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:48:04] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:48:07] [CMD ->] SD
+[17:48:07] [STATUS] SD state=OK clk=1 arch_id=3296 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:48:09] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:48:14] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:48:17] [CMD ->] SD
+[17:48:17] [STATUS] SD state=OK clk=1 arch_id=3296 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:48:19] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:48:24] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:48:27] [CMD ->] SD
+[17:48:27] [STATUS] SD state=OK clk=1 arch_id=3296 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:48:29] [TELEM]  seq=3169 utc=1796027318 tv=1 age_ms=0 queue_drop=0 cache_drop=0 replay=1 VALID hum_x10=229 temp_x10=272 relay=0
+[17:48:32] [CMD ->] SD
+[17:48:32] [STATUS] SD state=OK clk=1 arch_id=3296 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:48:32] [CMD ->] STATUS
+[17:48:33] [STATUS] STATUS sensor=OK hum_x10=220 temp_x10=273 relay=0 mode=AUTO period_ms=2000 on_x10=310 off_x10=305 rtc=OK utc=1796032112 boots=8 iwdg=0 sd=OK
+[17:48:33] [CMD ->] TIME
+[17:48:33] [STATUS] TIME utc=1796032112 valid=1 lse=1 vbat=1 boots=8 iwdg=0 bdcr=0x00008103
+[17:48:33] === [阶段 5] 关键验收指标汇总 ===
+[17:48:33] OTA 推送耗时        : 72.51 s
+[17:48:33] 固件转正状态        : VERSION fw=2.1.0 ota=CONFIRMED attempts=0 err=0
+[17:48:33] 初始 TIME           : TIME utc=1796032047 valid=1 lse=1 vbat=1 boots=8 iwdg=0 bdcr=0x00008103
+[17:48:33] 结束 TIME           : TIME utc=1796032112 valid=1 lse=1 vbat=1 boots=8 iwdg=0 bdcr=0x00008103
+[17:48:33] 初始 STATUS         : STATUS sensor=OK hum_x10=223 temp_x10=273 relay=0 mode=AUTO period_ms=2000 on_x10=310 off_x10=305 rtc=OK utc=1796032047 boots=8 iwdg=0 sd=OK
+[17:48:33] 结束 STATUS         : STATUS sensor=OK hum_x10=220 temp_x10=273 relay=0 mode=AUTO period_ms=2000 on_x10=310 off_x10=305 rtc=OK utc=1796032112 boots=8 iwdg=0 sd=OK
+[17:48:33] 初始 SD             : SD state=OK clk=1 arch_id=3296 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:48:33] 结束 SD             : SD state=OK clk=1 arch_id=3296 pend=0 gap=0 trunc=0 ioerr=0 free_mb=29827
+[17:48:33] SD 采样次数         : 8
+[17:48:33] 遥测统计            : 13 条, 平均间隔 5.05 s (min=5.03s, max=5.09s)
+[17:48:33] 检查项 [fw=2.1.0 & CONFIRMED]: PASS
+[17:48:33] 检查项 [TIME lse=1]: PASS
+[17:48:33] 检查项 [TIME valid=1]: PASS
+[17:48:33] 检查项 [TIME iwdg=0]: PASS
+[17:48:33] 检查项 [SD clk=1]: PASS
+[17:48:33] 检查项 [SD state=OK]: PASS
+[17:48:33] 检查项 [SD arch_id > 0]: PASS
+[17:48:33] 检查项 [SD trunc=0]: PASS
+[17:48:33] 检查项 [SD ioerr=0]: PASS
+[17:48:33] 检查项 [SD gap=0]: PASS
+[17:48:33] 检查项 [遥测条数 >= 25]: FAIL
+[17:48:33] arch_id 变化: 3296 -> 3296, pend=0, free_mb=29827, iwdg=0
+[17:48:33] 最终结论: 部分验收项未达标，请检查上方日志！
+[17:48:33] 正在关闭临时启动的 Broker (PID=17612) ...
+[17:48:33] 临时 Broker 已关闭，1883 端口已释放。
